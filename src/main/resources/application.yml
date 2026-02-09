@@ -1,0 +1,6 @@
+spring:
+  ai:
+    google:
+      genai:
+        api-key: AIzaSyBnCoSnMNS0hiwaym295ILR3qlHytwmN9I
+        model: gemini-1.5-flash
